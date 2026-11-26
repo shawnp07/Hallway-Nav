@@ -1,5 +1,12 @@
 # Hallway-Nav
-A [React](https://react.dev/)-based app to help NCHS students find their classrooms.
+A [React](https://react.dev/)-based app to help Naperville Central High School students find their classrooms. The application determines a path from the front entrance door of the school to a selected classroom. This will help incoming students figure out how to memorize the rooms on their schedules.
+
+## Where this version still needs work:
+- When a path goes through multiple floors, the destination's floor does not display properly, so only the path to the stairs is displayed.
+![2nd floor image](/2ndFloor.png)
+
+The algorithm in this version works better when the room is on the ground floor.
+![1st floor image](/1stFloor.png)
 
 ## How to run
 - Install [VSCode](https://code.visualstudio.com/), [NodeJS](https://nodejs.org/en), and [NPM](https://www.npmjs.com/). Depending on the operating system of your personal computer, you might need to install [Homebrew](https://brew.sh/) for some of the programs to work.
